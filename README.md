@@ -74,7 +74,7 @@ See `sample/jobs/example-acme-engineer/` for a filled-in fictional example with 
 
 ### What gets committed
 
-The repo uses an allowlist `.gitignore`: only shareable paths are tracked (`sample/`, `jobs/_template/`, templates, assets, scripts, docs). Your `sections/`, real `jobs/<slug>/`, PDFs, and `assets/photo.png` are gitignored.
+The repo uses an allowlist `.gitignore`: only shareable paths are tracked (`sample/`, `jobs/_template/`, `.cursor/skills/`, templates, assets, scripts, docs). Your `sections/`, real `jobs/<slug>/`, PDFs, and `assets/photo.png` are gitignored.
 
 | What | Tracked (shareable) | Gitignored (local only) |
 |------|---------------------|-------------------------|
@@ -132,7 +132,7 @@ Full conventions and examples are in `AGENTS.md` and `sample/sections/`.
 
 ## 4. Create an application
 
-Ask your coding agent (say **"follow AGENTS.md"**):
+Ask your coding agent (say **"follow AGENTS.md"** or **"new application"** — the project skill walks through the steps):
 
 ```
 Run ./scripts/setup.sh if I haven't yet.

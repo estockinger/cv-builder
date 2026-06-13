@@ -26,6 +26,8 @@ templates/             Pandoc HTML templates
 scripts/
   setup.sh             bootstrap sections/ from sample/
 build.sh               composes markdown and renders PDFs
+.cursor/skills/
+  new-cv-application/  agent skill for creating job applications
 ```
 
 ## Job resolution

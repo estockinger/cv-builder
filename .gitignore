@@ -10,6 +10,11 @@
 !/assets
 !/sample
 !/jobs
+!/.cursor/
+/.cursor/*
+!/.cursor/skills/
+/.cursor/skills/*
+!/.cursor/skills/**/*
 
 # Under jobs/, track only the starter template; real applications stay local.
 /jobs/*
