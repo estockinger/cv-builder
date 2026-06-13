@@ -1,0 +1,1 @@
+Platform engineer with a track record of improving developer experience, service reliability, and cross-team delivery. Experienced in Kubernetes operations, API design, and leading migrations without disrupting product roadmaps. Seeking a senior platform role where infrastructure work directly enables product teams.

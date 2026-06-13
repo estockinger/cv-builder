@@ -1,0 +1,14 @@
+/* Print / PDF specific rules for WeasyPrint */
+
+@page {
+  size: A4;
+  margin: 1.1cm 1.5cm 1.1cm 1.5cm;
+}
+
+/* Keep experience and education entries intact across pages */
+h3.role { page-break-after: avoid; }
+h3.role + .meta { page-break-before: avoid; }
+.tech { page-break-before: avoid; }
+
+/* Avoid orphan section headers at page bottom */
+h2 { break-after: avoid; page-break-after: avoid; }

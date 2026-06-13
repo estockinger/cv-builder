@@ -1,0 +1,27 @@
+meta:
+  firstname: Jordan
+  lastname: Rivera
+  tagline: Platform engineering · Kubernetes · Developer experience
+  email: jordan.rivera@example.com
+  phone: "+1 555 010 2030"
+  address: 123 Example Street, Portland, OR 97201
+  linkedin: jordan-rivera-example
+  github: jordan-rivera-example
+  citizenship: United States
+  photo: assets/photo.placeholder.png
+  languages:
+    - {name: English, note: native}
+    - {name: Spanish, note: C1}
+    - {name: French,  note: B1}
+  role: Senior Software Engineer
+  company: Acme Corp
+  date: 2026-06-13
+
+sections:
+  - summary
+  - experience
+  - two-col:
+      left: education
+      right: achievements
+  - projects
+  - skills

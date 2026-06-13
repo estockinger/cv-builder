@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>$firstname$ $lastname$ — Cover Letter</title>
+$for(css)$<link rel="stylesheet" href="$css$">
+$endfor$
+</head>
+<body class="letter">
+
+<header class="letter-header">
+  <h1>$firstname$ <span class="surname">$lastname$</span></h1>
+  <div class="contact">
+$if(email)$<span>$email$</span>$endif$
+$if(phone)$ · <span>$phone$</span>$endif$
+$if(address)$ · <span>$address$</span>$endif$
+  </div>
+</header>
+
+$if(recipient)$
+<div class="recipient">$recipient$</div>
+$endif$
+
+$if(date)$
+<div class="date">$date$</div>
+$endif$
+
+$if(subject)$
+<div class="subject">$subject$</div>
+$endif$
+
+<div class="body">
+$body$
+</div>
+
+<div class="signature">
+$if(closing)$<div class="closing">$closing$</div>$else$<div class="closing">Sincerely,</div>$endif$
+<div class="name">$firstname$ $lastname$</div>
+</div>
+
+</body>
+</html>

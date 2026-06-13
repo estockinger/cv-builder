@@ -1,0 +1,1 @@
+Software engineer with experience building web applications, data pipelines, and developer tools. Background spans backend services at a mid-size SaaS company, an open-source contribution during a research internship, and a master's thesis on distributed systems. Currently focused on platform engineering and reliable delivery at scale.

@@ -1,0 +1,4 @@
+/* Per-job accent override — see assets/style.css for the default theme. */
+:root {
+  --accent: #1a4d8f;
+}

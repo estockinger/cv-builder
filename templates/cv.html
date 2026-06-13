@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>$firstname$ $lastname$ — CV</title>
+$for(css)$<link rel="stylesheet" href="$css$">
+$endfor$
+</head>
+<body>
+
+<header class="cv-header">
+  <div class="identity">
+    <div class="name-line">
+      <h1>$firstname$ <span class="surname">$lastname$</span></h1>
+$if(tagline)$
+      <div class="tagline">$tagline$</div>
+$endif$
+    </div>
+    <div class="contact">
+$if(email)$      <span><img class="icon" src="assets/icons/envelope.svg" alt="">$email$</span>
+$endif$
+$if(phone)$      <span><img class="icon" src="assets/icons/phone.svg" alt="">$phone$</span>
+$endif$
+$if(address)$      <span><img class="icon" src="assets/icons/location.svg" alt="">$address$</span>
+$endif$
+$if(linkedin)$      <span><img class="icon" src="assets/icons/linkedin.svg" alt="">linkedin.com/in/$linkedin$</span>
+$endif$
+$if(github)$      <span><img class="icon" src="assets/icons/github.svg" alt="">github.com/$github$</span>
+$endif$
+$if(citizenship)$      <span><img class="icon" src="assets/icons/star.svg" alt="">Citizen of $citizenship$</span>
+$endif$
+$if(languages)$      <span><img class="icon" src="assets/icons/globe.svg" alt="">$for(languages)$$it.name$ ($it.note$)$sep$, $endfor$</span>
+$endif$
+    </div>
+  </div>
+$if(photo)$
+  <div class="photo"><img src="$photo$" alt=""></div>
+$endif$
+</header>
+
+<main>
+$body$
+</main>
+
+</body>
+</html>

@@ -1,0 +1,22 @@
+# Ignore everything at the repo root, then re-include shareable paths.
+/*
+!/.gitignore
+!/README.md
+!/AGENTS.md
+!/LICENSE
+!/build.sh
+!/scripts
+!/templates
+!/assets
+!/sample
+!/jobs
+
+# Under jobs/, track only the starter template; real applications stay local.
+/jobs/*
+!/jobs/_template
+
+# Never track output, PDFs, the real headshot, or OS cruft anywhere.
+**/out/
+*.pdf
+/assets/photo.png
+**/.DS_Store
